@@ -7,7 +7,7 @@
 The app needs a tray icon, a window, access to the registry and files, and has to draw covers.
 
 ## Decision
-Electron with plain HTML, CSS and JavaScript, like the other OpenLuis apps. Parsers for Steam's VDF format and for
+Electron with plain HTML, CSS and JavaScript. Parsers for Steam's VDF format and for
 Battle.net's product database are written here; SQLite comes with Node.js.
 
 ## Alternatives considered

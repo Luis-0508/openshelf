@@ -105,7 +105,6 @@ input[role="switch"]:checked::after { background: var(--on-strong); transform: t
 #key::placeholder { color: var(--soft); }
 #key-note:empty { display: none; }
 .settings footer { display: flex; align-items: flex-start; gap: 20px; margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); }
-.settings footer img { width: 104px; padding: 8px; border-radius: 6px; background: #ffffff; }
 .settings footer .hint { margin-top: 8px; font-size: 12px; line-height: 16px; }
 
 @media (max-width: 760px) {
