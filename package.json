@@ -1,7 +1,7 @@
 {
   "name": "openshelf",
   "productName": "OpenShelf",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "description": "Adds games from Epic, GOG and other launchers to Steam, with artwork and without duplicates.",
   "author": "Luis-0508",
