@@ -5,7 +5,7 @@ authoritative:** if git, the code or GitHub issues disagree with this
 file, trust them and correct this file.
 
 - Last updated: 2026-12-26
-- Verified against: `main` at `COMMIT`
+- Verified against: `main` at `75c4ae6`
 
 ## What exists
 
