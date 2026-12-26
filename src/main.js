@@ -21,7 +21,7 @@ const fixture = !app.isPackaged && process.env.OPENSHELF_FIXTURE ? require(path.
 if (fixture) app.setPath('userData', fixture.userData);
 
 protocol.registerSchemesAsPrivileged([{ scheme: 'art', privileges: { secure: true } }]);
-app.setAppUserModelId('de.openluis.openshelf');
+app.setAppUserModelId('io.github.luis-0508.openshelf');
 
 let win = null;
 let tray = null;

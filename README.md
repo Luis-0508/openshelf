@@ -157,12 +157,7 @@ Please do not report security-sensitive issues publicly. See [SECURITY.md](SECUR
 
 ## License
 
-[AGPL-3.0](LICENSE). The OpenLuis name and logo are not covered by it.
+[AGPL-3.0](LICENSE).
 
 OpenShelf is not affiliated with Valve or any of the launchers. Steam and all other names belong to their owners, and so
 does the artwork the app downloads on your PC.
-
-<div align="center">
-<br>
-<sub>Ein Projekt von OpenLuis</sub>
-</div>

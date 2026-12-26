@@ -21,7 +21,7 @@ Runs in the tray and is opened rarely: to see what was added, why something was 
 - UI language is German.
 
 ## Brand Commitments
-"Ein Projekt von OpenLuis" with the official logo in the info area.
+A personal project of Luis-0508 with its own name and app icon (`assets/app-icon.svg`).
 
 ## Product Principles
 1. Never add a game twice; explain every skip.

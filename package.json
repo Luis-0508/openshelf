@@ -4,7 +4,7 @@
   "version": "1.2.0",
   "private": true,
   "description": "Adds games from Epic, GOG and other launchers to Steam, with artwork and without duplicates.",
-  "author": "OpenLuis",
+  "author": "Luis-0508",
   "license": "AGPL-3.0-only",
   "main": "src/main.js",
   "scripts": {
@@ -22,7 +22,7 @@
     "playwright-core": "1.66.1"
   },
   "build": {
-    "appId": "de.openluis.openshelf",
+    "appId": "io.github.luis-0508.openshelf",
     "productName": "OpenShelf",
     "files": [
       "src/**",
