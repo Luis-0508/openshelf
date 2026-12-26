@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Games from Epic, GOG, EA and Xbox move into one row in Steam. A game that exists twice is added once.">
+<style>
+  text { font: 600 15px "Segoe UI", system-ui, sans-serif; fill: #5f5f5f; }
+  .big { font-size: 17px; fill: #1a1a1a; }
+  .line { fill: #1a1a1a; }
+  @media (prefers-color-scheme: dark) { text { fill: #ababab; } .big { fill: #f3f3f3; } .line { fill: #f3f3f3; } }
+  .g { animation: 9s cubic-bezier(.65,0,.2,1) infinite; }
+  .a { animation-name: a; } .b { animation-name: b; } .c { animation-name: c; } .d { animation-name: d; } .e { animation-name: e; } .f { animation-name: f; } .x { animation-name: x; }
+  .a { transform: translate(250px,166px); } .b { transform: translate(320px,166px); } .c { transform: translate(390px,166px); }
+  .d { transform: translate(460px,166px); } .e { transform: translate(530px,166px); } .f { transform: translate(600px,166px); } .x { transform: translate(390px,166px); opacity: 0; }
+  @keyframes a { 0%,14% { transform: translate(60px,40px); } 34%,92% { transform: translate(250px,166px); } 100% { transform: translate(60px,40px); } }
+  @keyframes b { 0%,17% { transform: translate(124px,40px); } 37%,92% { transform: translate(320px,166px); } 100% { transform: translate(124px,40px); } }
+  @keyframes c { 0%,20% { transform: translate(292px,40px); } 40%,92% { transform: translate(390px,166px); } 100% { transform: translate(292px,40px); } }
+  @keyframes x { 0%,24% { transform: translate(188px,40px); opacity: 1; } 42% { transform: translate(390px,96px); opacity: 1; } 50%,92% { transform: translate(390px,166px); opacity: 0; } 100% { transform: translate(188px,40px); opacity: 1; } }
+  @keyframes d { 0%,23% { transform: translate(356px,40px); } 43%,92% { transform: translate(460px,166px); } 100% { transform: translate(356px,40px); } }
+  @keyframes e { 0%,26% { transform: translate(560px,40px); } 46%,92% { transform: translate(530px,166px); } 100% { transform: translate(560px,40px); } }
+  @keyframes f { 0%,29% { transform: translate(760px,40px); } 49%,92% { transform: translate(600px,166px); } 100% { transform: translate(760px,40px); } }
+  @media (prefers-reduced-motion: reduce) { .g { animation: none; } }
+</style>
+<text x="60" y="24">Epic Games</text><text x="292" y="24">GOG</text><text x="560" y="24">EA app</text><text x="760" y="24">Xbox</text>
+<g class="g x"><rect width="56" height="84" rx="4" fill="#f2643d"/><circle cx="28" cy="34" r="15" fill="#f7f0d8"/></g>
+<g class="g a"><rect width="56" height="84" rx="4" fill="#2b1b3d"/><circle cx="28" cy="38" r="17" fill="#f08a57"/></g>
+<g class="g b"><rect width="56" height="84" rx="4" fill="#e7c35a"/><path d="M12 58 Q12 26 28 26 Q44 26 44 58 Z" fill="#b8402f"/></g>
+<g class="g c"><rect width="56" height="84" rx="4" fill="#f2643d"/><circle cx="28" cy="34" r="15" fill="#f7f0d8"/></g>
+<g class="g d"><rect width="56" height="84" rx="4" fill="#12343b"/><path d="M28 30 L8 18 L12 48 L28 44 L44 48 L48 18 Z" fill="#e9dcc3"/></g>
+<g class="g e"><rect width="56" height="84" rx="4" fill="#5d8799"/><path d="M0 62 L18 32 L30 50 L40 38 L56 62 V84 H0 Z" fill="#dfe7e6"/></g>
+<g class="g f"><rect width="56" height="84" rx="4" fill="#6e8b74"/><path d="M18 64 L22 34 H17 V20 H24 V26 H32 V20 H39 V34 H34 L38 64 Z" fill="#fbf7ec"/></g>
+<rect class="line" x="232" y="256" width="442" height="4" rx="2"/>
+<text class="big" x="250" y="284">Steam: Externe Spiele</text>
+</svg>

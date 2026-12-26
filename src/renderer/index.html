@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<meta name="color-scheme" content="light dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' art:">
+<title>OpenShelf</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<svg hidden>
+  <symbol id="i-gear" viewBox="0 0 20 20"><path d="M3 6h7m4 0h3M3 14h3m4 0h7"/><circle cx="12" cy="6" r="2"/><circle cx="8" cy="14" r="2"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 20 20"><path d="M16 10a6 6 0 1 1-1.8-4.3M16 3v3.5h-3.5"/></symbol>
+  <symbol id="i-back" viewBox="0 0 20 20"><path d="M12 4 6 10l6 6"/></symbol>
+</svg>
+
+<nav class="side" aria-label="Spiele">
+  <header>
+    <div class="bar">
+      <h1 id="headline">Spiele werden gesucht</h1>
+      <button id="refresh" class="icon" aria-label="Neu suchen" title="Neu suchen"><svg><use href="#i-refresh"/></svg></button>
+      <button id="open-settings" class="icon" aria-label="Einstellungen" title="Einstellungen" aria-pressed="false"><svg><use href="#i-gear"/></svg></button>
+    </div>
+    <p id="subline" aria-live="polite"></p>
+    <button id="primary" class="button primary" hidden></button>
+  </header>
+  <div class="list" id="list"></div>
+  <button class="launcher-link" id="open-launchers" aria-pressed="false"><span>Launcher</span><small id="launcher-count"></small></button>
+</nav>
+
+<main id="pane">
+  <button class="button back" id="back"><svg><use href="#i-back"/></svg>Alle Spiele</button>
+
+  <article id="game" hidden>
+    <div class="hero" id="hero"></div>
+    <div class="body">
+      <div class="heading">
+        <div><h2 id="g-title"></h2><p id="g-status"></p></div>
+        <button class="button" id="g-action"></button>
+      </div>
+      <div class="art" id="g-art"></div>
+      <dl>
+        <dt>Launcher</dt><dd id="g-launcher"></dd>
+        <dt>Kategorie</dt><dd id="g-category"></dd>
+        <dt>Bilder</dt><dd id="g-source"></dd>
+        <dt>Startbefehl</dt><dd id="g-target"></dd>
+      </dl>
+    </div>
+  </article>
+
+  <section id="empty" class="empty" hidden><h2>Noch keine Spiele</h2><p>Installiere ein Spiel über Epic, GOG oder einen anderen Launcher. Es taucht dann hier auf.</p></section>
+
+  <section id="launchers" class="settings" hidden>
+    <h2>Launcher</h2>
+    <p class="hint">Aus verknüpften Launchern kommen deine installierten Spiele automatisch in Steam. Anmelden musst du dich hier nirgends.</p>
+    <div id="launcher-groups"></div>
+  </section>
+
+  <section id="settings" class="settings" hidden>
+    <h2>Einstellungen</h2>
+    <label class="row"><span>Neue Spiele von allein hinzufügen<small>Sucht alle fünf Minuten nach neu installierten Spielen.</small></span><input type="checkbox" role="switch" data-setting="auto"></label>
+    <label class="row"><span>Steam dafür neu starten<small>Steam übernimmt Änderungen nur, wenn es geschlossen ist. Ohne diese Option wartet OpenShelf, bis du es schließt. Läuft ein Spiel, wird nie neu gestartet.</small></span><input type="checkbox" role="switch" data-setting="restartSteam"></label>
+    <label class="row"><span>Mit Windows starten<small>Läuft dann im Infobereich der Taskleiste.</small></span><input type="checkbox" role="switch" data-setting="autostart"></label>
+    <label class="row"><span>Steam-Konto</span><select id="account"></select></label>
+    <div class="row"><span>Sicherungen<small>Vor jeder Änderung werden deine Steam-Einträge und Kategorien gesichert.</small></span><button class="button" id="backups">Ordner öffnen</button></div>
+
+    <h3><label for="key">SteamGridDB-Schlüssel</label></h3>
+    <p class="hint">Freiwillig. Damit findet OpenShelf auch Cover für Spiele, die es nicht im Steam-Shop gibt. <button type="button" class="link" id="key-page">Kostenlosen Schlüssel holen</button></p>
+    <form class="key" id="key-form"><input id="key" type="password" autocomplete="off" spellcheck="false"><button class="button">Speichern</button></form>
+    <p class="hint" id="key-note" role="status"></p>
+
+    <footer>
+      <img src="../../assets/openluis-logo.png" alt="OpenLuis">
+      <div><p>Ein Projekt von OpenLuis<br>OpenShelf <span id="version"></span></p>
+      <p class="hint">Für die Bildersuche gehen Spieltitel an den Steam-Shop und, mit Schlüssel, an SteamGridDB. GOG und Microsoft erhalten die Shop-Nummer. Cover gehören ihren Rechteinhabern. OpenShelf gehört nicht zu Valve.</p></div>
+    </footer>
+  </section>
+</main>
+</body>
+</html>

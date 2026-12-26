@@ -1,0 +1,56 @@
+{
+  "name": "openshelf",
+  "productName": "OpenShelf",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Adds games from Epic, GOG and other launchers to Steam, with artwork and without duplicates.",
+  "author": "OpenLuis",
+  "license": "AGPL-3.0-only",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "test:e2e": "node test/e2e.cjs",
+    "scan": "node scripts/scan.js",
+    "dist": "electron-builder --win nsis portable --publish never",
+    "demo": "node demo/build.js",
+    "screenshots": "node demo/screenshots.js"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "playwright-core": "1.58.2"
+  },
+  "build": {
+    "appId": "de.openluis.openshelf",
+    "productName": "OpenShelf",
+    "files": [
+      "src/**",
+      "assets/**",
+      "package.json"
+    ],
+    "directories": {
+      "output": "dist"
+    },
+    "win": {
+      "icon": "assets/app-icon.png",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "OpenShelf-${version}-setup.exe"
+    },
+    "portable": {
+      "artifactName": "OpenShelf-portable.exe"
+    }
+  },
+  "homepage": "https://luis-0508.github.io/openshelf/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Luis-0508/openshelf.git"
+  }
+}
